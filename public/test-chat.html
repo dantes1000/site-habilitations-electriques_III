@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Test Chat API</title>
+</head>
+<body>
+    <h1>Test Chat API</h1>
+    <div>
+        <textarea id="message" rows="4" cols="50">Bonjour, je veux une formation B0</textarea>
+        <br>
+        <button onclick="sendMessage()">Envoyer</button>
+    </div>
+    <div id="response" style="margin-top: 20px; padding: 10px; border: 1px solid #ccc;"></div>
+
+    <script>
+        async function sendMessage() {
+            const message = document.getElementById('message').value;
+            const conversationId = 'test_' + Date.now();
+            
+            const responseDiv = document.getElementById('response');
+            responseDiv.innerHTML = 'Envoi en cours...';
+            
+            try {
+                const response = await fetch('/api/chat', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify({
+                        conversationId,
+                        messages: [
+                            { role: 'user', content: message }
+                        ],
+                        quoteData: {}
+                    })
+                });
+                
+                const data = await response.json();
+                responseDiv.innerHTML = `
+                    <strong>Status:</strong> ${response.status}<br>
+                    <strong>Message:</strong> ${data.message}<br>
+                    <strong>Conversation ID:</strong> ${data.conversationId}<br>
+                    <pre>${JSON.stringify(data, null, 2)}</pre>
+                `;
+            } catch (error) {
+                responseDiv.innerHTML = `Erreur: ${error}`;
+            }
+        }
+    </script>
+</body>
+</html>

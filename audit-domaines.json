@@ -1,0 +1,56 @@
+[
+  {
+    "domaine": "aipr",
+    "chemin": "D:\\site-habilitations-electriques_III\\src\\lib\\chat-engine\\domains\\aipr\\knowledge-base",
+    "erreurs": 0,
+    "avertissements": 0,
+    "details": {
+      "erreurs": [],
+      "avertissements": []
+    }
+  },
+  {
+    "domaine": "caces",
+    "chemin": "D:\\site-habilitations-electriques_III\\src\\lib\\chat-engine\\domains\\caces\\knowledge-base",
+    "erreurs": 0,
+    "avertissements": 1,
+    "details": {
+      "erreurs": [],
+      "avertissements": [
+        "tarifs.ts: aucun tarif"
+      ]
+    }
+  },
+  {
+    "domaine": "echafaudage",
+    "chemin": "D:\\site-habilitations-electriques_III\\src\\lib\\chat-engine\\domains\\echafaudage\\knowledge-base",
+    "erreurs": 0,
+    "avertissements": 0,
+    "details": {
+      "erreurs": [],
+      "avertissements": []
+    }
+  },
+  {
+    "domaine": "electrique",
+    "chemin": "D:\\site-habilitations-electriques_III\\src\\lib\\chat-engine\\domains\\electrique\\knowledge-base",
+    "erreurs": 0,
+    "avertissements": 1,
+    "details": {
+      "erreurs": [],
+      "avertissements": [
+        "tarifs.ts: aucun tarif"
+      ]
+    }
+  },
+  {
+    "domaine": "sst",
+    "chemin": "D:\\site-habilitations-electriques_III\\src\\lib\\chat-engine\\domains\\sst\\knowledge-base",
+    "erreurs": 0,
+    "avertissements": 0,
+    "details": {
+      "erreurs": [],
+      "avertissements": []
+    }
+  }
+]

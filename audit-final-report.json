@@ -1,0 +1,311 @@
+{
+  "timestamp": "2026-01-13T16:44:08.309Z",
+  "config": {
+    "basePath": "D:\\site-habilitations-electriques_III\\src\\lib\\chat-engine\\domains",
+    "domains": [
+      "aipr",
+      "caces",
+      "echafaudage",
+      "electrique",
+      "sst"
+    ],
+    "requiredFiles": [
+      "faq.ts",
+      "formations.ts",
+      "tarifs.ts",
+      "references.ts",
+      "index.ts"
+    ],
+    "minSizes": {
+      "faq.ts": 1000,
+      "formations.ts": 1000,
+      "tarifs.ts": 500,
+      "references.ts": 500,
+      "index.ts": 100
+    }
+  },
+  "results": {
+    "total": {
+      "domains": 5,
+      "files": 0,
+      "errors": 0,
+      "warnings": 2
+    },
+    "domains": {
+      "aipr": {
+        "path": "D:\\site-habilitations-electriques_III\\src\\lib\\chat-engine\\domains\\aipr\\knowledge-base",
+        "exists": true,
+        "files": {
+          "faq.ts": {
+            "exists": true,
+            "size": 25019,
+            "hasExport": true,
+            "specificMetrics": {
+              "faqCount": 34
+            },
+            "errors": [],
+            "warnings": []
+          },
+          "formations.ts": {
+            "exists": true,
+            "size": 27409,
+            "hasExport": true,
+            "specificMetrics": {
+              "formationCount": 3
+            },
+            "errors": [],
+            "warnings": []
+          },
+          "tarifs.ts": {
+            "exists": true,
+            "size": 13578,
+            "hasExport": true,
+            "specificMetrics": {
+              "priceCount": 9
+            },
+            "errors": [],
+            "warnings": []
+          },
+          "references.ts": {
+            "exists": true,
+            "size": 19622,
+            "hasExport": true,
+            "specificMetrics": {},
+            "errors": [],
+            "warnings": []
+          },
+          "index.ts": {
+            "exists": true,
+            "size": 3671,
+            "hasExport": true,
+            "specificMetrics": {},
+            "errors": [],
+            "warnings": []
+          }
+        },
+        "errors": 0,
+        "warnings": 0
+      },
+      "caces": {
+        "path": "D:\\site-habilitations-electriques_III\\src\\lib\\chat-engine\\domains\\caces\\knowledge-base",
+        "exists": true,
+        "files": {
+          "faq.ts": {
+            "exists": true,
+            "size": 37450,
+            "hasExport": true,
+            "specificMetrics": {
+              "faqCount": 41
+            },
+            "errors": [],
+            "warnings": []
+          },
+          "formations.ts": {
+            "exists": true,
+            "size": 81683,
+            "hasExport": true,
+            "specificMetrics": {
+              "formationCount": 10
+            },
+            "errors": [],
+            "warnings": []
+          },
+          "tarifs.ts": {
+            "exists": true,
+            "size": 13020,
+            "hasExport": true,
+            "specificMetrics": {
+              "priceCount": 0
+            },
+            "errors": [],
+            "warnings": [
+              "Aucune fourchette de prix trouvée"
+            ]
+          },
+          "references.ts": {
+            "exists": true,
+            "size": 10307,
+            "hasExport": true,
+            "specificMetrics": {},
+            "errors": [],
+            "warnings": []
+          },
+          "index.ts": {
+            "exists": true,
+            "size": 4225,
+            "hasExport": true,
+            "specificMetrics": {},
+            "errors": [],
+            "warnings": []
+          }
+        },
+        "errors": 0,
+        "warnings": 1
+      },
+      "echafaudage": {
+        "path": "D:\\site-habilitations-electriques_III\\src\\lib\\chat-engine\\domains\\echafaudage\\knowledge-base",
+        "exists": true,
+        "files": {
+          "faq.ts": {
+            "exists": true,
+            "size": 24645,
+            "hasExport": true,
+            "specificMetrics": {
+              "faqCount": 44
+            },
+            "errors": [],
+            "warnings": []
+          },
+          "formations.ts": {
+            "exists": true,
+            "size": 10704,
+            "hasExport": true,
+            "specificMetrics": {
+              "formationCount": 8
+            },
+            "errors": [],
+            "warnings": []
+          },
+          "tarifs.ts": {
+            "exists": true,
+            "size": 5893,
+            "hasExport": true,
+            "specificMetrics": {
+              "priceCount": 7
+            },
+            "errors": [],
+            "warnings": []
+          },
+          "references.ts": {
+            "exists": true,
+            "size": 3740,
+            "hasExport": true,
+            "specificMetrics": {},
+            "errors": [],
+            "warnings": []
+          },
+          "index.ts": {
+            "exists": true,
+            "size": 1600,
+            "hasExport": true,
+            "specificMetrics": {},
+            "errors": [],
+            "warnings": []
+          }
+        },
+        "errors": 0,
+        "warnings": 0
+      },
+      "electrique": {
+        "path": "D:\\site-habilitations-electriques_III\\src\\lib\\chat-engine\\domains\\electrique\\knowledge-base",
+        "exists": true,
+        "files": {
+          "faq.ts": {
+            "exists": true,
+            "size": 36370,
+            "hasExport": true,
+            "specificMetrics": {
+              "faqCount": 47
+            },
+            "errors": [],
+            "warnings": []
+          },
+          "formations.ts": {
+            "exists": true,
+            "size": 25110,
+            "hasExport": true,
+            "specificMetrics": {
+              "formationCount": 3
+            },
+            "errors": [],
+            "warnings": []
+          },
+          "tarifs.ts": {
+            "exists": true,
+            "size": 19658,
+            "hasExport": true,
+            "specificMetrics": {
+              "priceCount": 0
+            },
+            "errors": [],
+            "warnings": [
+              "Aucune fourchette de prix trouvée"
+            ]
+          },
+          "references.ts": {
+            "exists": true,
+            "size": 21737,
+            "hasExport": true,
+            "specificMetrics": {},
+            "errors": [],
+            "warnings": []
+          },
+          "index.ts": {
+            "exists": true,
+            "size": 4771,
+            "hasExport": true,
+            "specificMetrics": {},
+            "errors": [],
+            "warnings": []
+          }
+        },
+        "errors": 0,
+        "warnings": 1
+      },
+      "sst": {
+        "path": "D:\\site-habilitations-electriques_III\\src\\lib\\chat-engine\\domains\\sst\\knowledge-base",
+        "exists": true,
+        "files": {
+          "faq.ts": {
+            "exists": true,
+            "size": 21868,
+            "hasExport": true,
+            "specificMetrics": {
+              "faqCount": 36
+            },
+            "errors": [],
+            "warnings": []
+          },
+          "formations.ts": {
+            "exists": true,
+            "size": 20422,
+            "hasExport": true,
+            "specificMetrics": {
+              "formationCount": 2
+            },
+            "errors": [],
+            "warnings": []
+          },
+          "tarifs.ts": {
+            "exists": true,
+            "size": 15626,
+            "hasExport": true,
+            "specificMetrics": {
+              "priceCount": 4
+            },
+            "errors": [],
+            "warnings": []
+          },
+          "references.ts": {
+            "exists": true,
+            "size": 7336,
+            "hasExport": true,
+            "specificMetrics": {},
+            "errors": [],
+            "warnings": []
+          },
+          "index.ts": {
+            "exists": true,
+            "size": 2689,
+            "hasExport": true,
+            "specificMetrics": {},
+            "errors": [],
+            "warnings": []
+          }
+        },
+        "errors": 0,
+        "warnings": 0
+      }
+    }
+  }
+}

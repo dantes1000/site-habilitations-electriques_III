@@ -1,0 +1,6 @@
+Domaine,Chemin,Erreurs,Avertissements
+"aipr","D:\site-habilitations-electriques_III\src\lib\chat-engine\domains\aipr\knowledge-base",0,0
+"caces","D:\site-habilitations-electriques_III\src\lib\chat-engine\domains\caces\knowledge-base",0,1
+"echafaudage","D:\site-habilitations-electriques_III\src\lib\chat-engine\domains\echafaudage\knowledge-base",0,0
+"electrique","D:\site-habilitations-electriques_III\src\lib\chat-engine\domains\electrique\knowledge-base",0,1
+"sst","D:\site-habilitations-electriques_III\src\lib\chat-engine\domains\sst\knowledge-base",0,0

@@ -1,0 +1,13 @@
+﻿# Environnement
+.env.local
+.env
+*.env
+secrets/
+.env.local.backup
+# Dépendances
+node_modules/
+dist/
+.astro/
+# Autres
+.DS_Store
+Thumbs.db
